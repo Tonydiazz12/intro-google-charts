@@ -1,0 +1,11 @@
+body {
+    background: linear-gradient(135deg, #1d7bd3, #00c6ff);
+}
+
+.card {
+    border: none;
+}
+
+footer {
+    font-size: 14px;
+}
